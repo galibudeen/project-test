@@ -1,0 +1,19 @@
+.passport-photo {
+  /* Official dimension ratio (Width: 3.5cm, Height: 4.5cm) */
+  width: 140px;
+  height: 180px;
+  
+  /* Prevents the face from stretching or squeezing */
+  object-fit: cover;
+  object-position: center top; 
+  
+  /* Mimics physical photo properties */
+  border: 2px solid #ffffff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+  
+  /* Ensures crisp rendering */
+  display: block;
+}
+
+ 
